@@ -1,1 +1,0 @@
-# Currying, Partial Application, and Dependency Injection
