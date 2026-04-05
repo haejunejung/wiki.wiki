@@ -1,1 +1,0 @@
-# Pre-Action Guard Pattern: 액션 실행 전 조건 검증을 우아하게

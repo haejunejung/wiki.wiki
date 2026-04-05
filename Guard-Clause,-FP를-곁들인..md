@@ -1,0 +1,1 @@
+# Guard Clause, FP를 곁들인.
